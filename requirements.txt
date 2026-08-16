@@ -1,0 +1,18 @@
+# Core Computer Vision
+opencv-python
+face-recognition
+dlib-bin==20.0.1
+numpy
+
+# GUI
+PyQt5
+
+# Audio / Text-to-Speech
+pygame
+pyttsx3
+
+# Optional utilities
+Pillow
+
+# Development / testing
+pytest

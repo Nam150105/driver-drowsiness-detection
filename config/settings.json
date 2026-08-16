@@ -1,0 +1,37 @@
+{
+  "detection": {
+    "ear_threshold": 0.25,
+    "eye_closed_duration_threshold": 1.5,
+    "perclos_threshold": 20.0,
+    "mar_threshold": 0.6,
+    "show_landmarks": false,
+    "show_face_box": true
+  },
+  "scoring": {
+    "warning_score": 31,
+    "danger_score": 61,
+    "eye_closure_weight": 40,
+    "perclos_weight": 30,
+    "yawning_weight": 15,
+    "head_pose_weight": 15
+  },
+  "alert": {
+    "enable_sound": true,
+    "enable_voice": true,
+    "alert_cooldown": 5,
+    "alert_volume": 80,
+    "voice_language": "en"
+  },
+  "display": {
+    "show_metrics": true,
+    "show_fps": true,
+    "mirror_camera": false,
+    "resolution": "640x480"
+  },
+  "camera": {
+    "source_type": "webcam",
+    "camera_device": 0,
+    "camera_url": "",
+    "video_file": ""
+  }
+}
